@@ -1,0 +1,11 @@
+dogs_vs_cats_small/
+data/
+saved_models/
+*.keras
+*.h5
+*.zip
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+kaggle.json
